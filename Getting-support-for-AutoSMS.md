@@ -12,7 +12,7 @@ For support from service provider:
 
 # Now getting support here
 
-You can inquire about issues with these clients via this site's issue tracking system. 
+You can inquire about issues with these clients (or file bugs/issues for them) via this site's [[issue tracking system|https://github.com/daluu/autosmsclients/issues]]. 
 
 You may also email me at mangaroo AT gmail dot com.
 
