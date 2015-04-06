@@ -15,7 +15,8 @@ A list of available clients to use with AutoSMS. Most are to be installed/downlo
 Mobile friendly web accessible clients: [[main site|http://autosmsclient.appspot.com/autosms]], [[alternate site|http://cuurlapps-daluu3.rhcloud.com/autosms.php]]
 
 [[Windows 7/Vista gadget|http://dlweb.s3.amazonaws.com/software/plugins/win7vista/autosms.gadget]]
-**NOTE:** If you have problems installing the gadget, you can rename the file from autosms.gadget to autosms.zip then be sure extracted folder is named autosms.gadget and finally copy folder to **%UserProfile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets**, where **%UserProfile%** is usually **C:\Users\YourUsername**. You may have to set folder options to show hidden and system files to find this folder location. Once copied, the gadget should show up in the gadgets list to add/install.
+
+**NOTE:** If you have problems installing the gadget, you can rename the file from autosms.gadget to autosms.zip then be sure extracted folder is named autosms.gadget and finally copy folder to ***%UserProfile%\AppData\Local\Microsoft\Windows Sidebar\Gadgets***, where ***%UserProfile%*** is usually ***C:\Users\YourUsername***. You may have to set folder options to show hidden and system files to find this folder location. Once copied, the gadget should show up in the gadgets list to add/install.
 
 [[Microsoft HTA app version (to run under IE7+)|http://dlweb.s3.amazonaws.com/software/plugins/hta_apps/autosmshta.zip]]
 
