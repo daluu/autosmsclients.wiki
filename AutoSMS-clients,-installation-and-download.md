@@ -6,13 +6,15 @@ A list of available clients to use with AutoSMS. Most are to be installed/downlo
 
 [[Opera Extension|https://addons.opera.com/en/extensions/details/autosms/?display=en]]
 
-[[Safari Extension|https://extensions.apple.com/details/?id=com.cuuldesigns.autosms-UASV6TAR75]]
-
 [[Windows Phone 8.1 app|http://www.windowsphone.com/en-us/store/app/autosms-client/036c352d-99ff-4fba-9aae-8886b6177a2f]]
 
 [[Windows 8 and 8.1 (Metro/Store) app|http://apps.microsoft.com/windows/app/autosms-client/0c89f13a-c1b0-4095-ae05-952c9ebb0987]]
 
 Mobile friendly web accessible clients: [[main site|http://autosmsclient.appspot.com/autosms]], [[alternate site|http://cuurlapps-daluu3.rhcloud.com/autosms.php]]
+
+[[Safari Extension|https://extensions.apple.com/details/?id=com.cuuldesigns.autosms-UASV6TAR75]]
+
+**NOTE:** Be sure to set Safari preferences > Privacy > Block cookies and other website data to "Never". Then restart Safari (e.g. close and reopen Safari). If that setting is some other value, the extension will fail to send the SMS, see [[issue 2|https://github.com/daluu/autosmsclients/issues/2]] for details.
 
 [[Windows 7/Vista gadget|http://dlweb.s3.amazonaws.com/software/plugins/win7vista/autosms.gadget]]
 
