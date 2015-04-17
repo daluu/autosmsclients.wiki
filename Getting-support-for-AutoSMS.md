@@ -38,4 +38,6 @@ The clients I build are limited/restricted to the API functionality offered by t
 
 This is a limitation of the (API) service provider. It does not distinguish when a code is entered incorrectly or there's some other problem.
 
-For example, the API service requires session state / cookie support, so if you build a client that doesn't offer that, it will fail with this particular error message quirk. Such is the case of using the Microsoft HTA version of the client on a computer with IE 6 or older, not with IE7 or newer. Seems lately, such is also the case for Safari extension (issue 2 on this site).
+For example, the API service requires session state / cookie support, so if you build a client that doesn't offer that, it will fail with this particular error message quirk. Such is the case of using the Microsoft HTA version of the client on a computer with IE 6 or older, not with IE7 or newer. 
+
+Also, some clients/extensions require certain configurations to work correctly, so the user must set those configurations themselves. Take the Safari extenskion for example: set Safari preferences > Privacy > Block cookies and other website data to "Never". Then restart Safari (e.g. close and reopen Safari). If that setting is some other value, the extension will fail to send the SMS, see [[issue 2|https://github.com/daluu/autosmsclients/issues/2]] for details.
