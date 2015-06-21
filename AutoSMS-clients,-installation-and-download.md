@@ -12,9 +12,9 @@ A list of available clients to use with AutoSMS. Most are to be installed/downlo
 
 Mobile friendly web accessible clients: [[main site|http://autosmsclient.appspot.com/autosms]], [[alternate site|http://cuurlapps-daluu3.rhcloud.com/autosms.php]]
 
-[[Safari Extension primary download: |https://extensions.apple.com/details/?id=com.cuuldesigns.autosms-UASV6TAR75]]
+[[Safari Extension primary download link |https://extensions.apple.com/details/?id=com.cuuldesigns.autosms-UASV6TAR75]]
 
-[[Safari Extension alternate download: |https://github.com/daluu/autosmsclients/releases/download/v1.0/AutoSMS-SafariExtension.zip]]
+[[Safari Extension alternate download link |https://github.com/daluu/autosmsclients/releases/download/v1.0/AutoSMS-SafariExtension.zip]]
 
 **NOTE:** Be sure to set Safari preferences > Privacy > Block cookies and other website data to "Never". Then restart Safari (e.g. close and reopen Safari). If that setting is some other value, the extension will fail to send the SMS, see [[issue 2|https://github.com/daluu/autosmsclients/issues/2]] for details.
 
