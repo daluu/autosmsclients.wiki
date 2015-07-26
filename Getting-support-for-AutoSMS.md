@@ -41,3 +41,8 @@ This is a limitation of the (API) service provider. It does not distinguish when
 For example, the API service requires session state / cookie support, so if you build a client that doesn't offer that, it will fail with this particular error message quirk. Such is the case of using the Microsoft HTA version of the client on a computer with IE 6 or older, not with IE7 or newer. 
 
 Also, some clients/extensions require certain configurations to work correctly, so the user must set those configurations themselves. Take the Safari extenskion for example: set Safari preferences > Privacy > Block cookies and other website data to "Never". Then restart Safari (e.g. close and reopen Safari). If that setting is some other value, the extension will fail to send the SMS, see [[issue 2|https://github.com/daluu/autosmsclients/issues/2]] for details.
+
+**What if I don't like these clients?**
+
+You are welcome to try others that exist. There are not many that are free and w/o registration or restrictions. One other you could try is [[TextBelter|https://github.com/daluu/textbelt-clients/wiki/Textbelt-clients,-installation-and-download]]
+
