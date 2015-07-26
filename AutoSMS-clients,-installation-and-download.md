@@ -22,7 +22,7 @@ For alternate download, unzip file, then double-click extracted file OR drag and
 
 [[Mac OS X dashboard widget|https://github.com/daluu/autosmsclients/releases/download/v1.0/AutoSMS-MacOsXDashboard.wdgt.zip]]
 
-Unzip file then double-click extraced file to install. **NOTE:** Be sure to set Safari preferences > Privacy > Block cookies and other website data to "Never". Then restart Safari (e.g. close and reopen Safari). If that setting is some other value, the extension will fail to send the SMS, see [[issue 2|https://github.com/daluu/autosmsclients/issues/2]] for details.
+Unzip file then double-click extracted file to install. **NOTE:** Be sure to set Safari preferences > Privacy > Block cookies and other website data to "Never". Then restart Safari (e.g. close and reopen Safari). If that setting is some other value, the extension will fail to send the SMS, see [[issue 2|https://github.com/daluu/autosmsclients/issues/2]] for details.
 
 [[Windows 7/Vista gadget|https://github.com/daluu/autosmsclients/releases/download/v1.0/AutoSMS-WindowsVista-7Gadget.zip]]
 
@@ -30,7 +30,7 @@ Unzip file then double-click extracted file to install. **NOTE:** If you have pr
 
 [[Microsoft HTA app version (to run under IE7+)|https://github.com/daluu/autosmsclients/releases/download/v1.0/AutoSMS-HTA-App.zip]]
 
-**Clients by others and provider of AutoSMS server**
+**Clients by others and provider of AutoSMS service**
 
 [[Android app|http://www.textr.us/anonytext]]
 
