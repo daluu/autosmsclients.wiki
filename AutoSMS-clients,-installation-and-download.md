@@ -14,11 +14,11 @@ Mobile friendly web accessible clients: [[main site|http://autosmsclient.appspot
 
 [[Safari Extension primary download link |https://extensions.apple.com/details/?id=com.cuuldesigns.autosms-UASV6TAR75]]
 
-[[Safari Extension alternate download link |https://github.com/daluu/autosmsclients/releases/download/v1.0/AutoSMS-SafariExtension.zip]]
+[[Safari Extension alternate download link |https://github.com/daluu/autosmsclients/raw/master/autosms.safariextz]]
 
 **NOTE:** Be sure to set Safari preferences > Privacy > Block cookies and other website data to "Never". Then restart Safari (e.g. close and reopen Safari). If that setting is some other value, the extension will fail to send the SMS, see [[issue 2|https://github.com/daluu/autosmsclients/issues/2]] for details.
 
-For alternate download, unzip file, then double-click extracted file OR drag and drop it into Safari to install.
+For alternate download, unzip file (if needed), then double-click extracted file OR drag and drop it into Safari to install.
 
 [[Mac OS X dashboard widget|https://github.com/daluu/autosmsclients/releases/download/v1.0/AutoSMS-MacOsXDashboard.wdgt.zip]]
 
