@@ -2,10 +2,7 @@ Those interested can fork project and submit pull requests for bug fixes, enhanc
 
 **Suggestions for bug fixes and enhancements:**
 
-* help me fix Safari extension (issue 2)
-* fix and/or get the Mac OS X dashboard widget compiled and working to distribute
-* implement issue 3 for the various clients available
-* improve UI look & feel of the various clients. I targetted functionality rather than user experience (UX) for these clients
+* improve UI look & feel of the various clients. I targeted functionality rather than user experience (UX) for these clients
 
 **Here's some suggestive thoughts:**
 
